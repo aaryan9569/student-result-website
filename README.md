@@ -10,7 +10,7 @@ Open `index.html` in a modern web browser. Alternatively, run a local static ser
 py -m http.server 8000
 ```
 
-Then open `http://localhost:8000`.
+https://aaryan9569.github.io/student-result-website/
 
 ## Features
 
